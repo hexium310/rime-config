@@ -1,0 +1,18 @@
+[recipes.rime-hexium310]
+name = "Hexium310's config"
+description = "rime configuration based on Mintimate/oh-my-rime"
+source = "hexium310/rime-config"
+dependencies = ["oh-my-rime"]
+
+[recipes.rime-hexium310.install]
+source = ["*.custom.yaml"]
+
+[recipes.oh-my-rime]
+name = "oh-my-rime"
+source = "hexium310/oh-my-rime@fix/schema-syntax"
+
+[recipes.oh-my-rime.install]
+source = [
+  "dicts/**",
+  "*.yaml"
+]
