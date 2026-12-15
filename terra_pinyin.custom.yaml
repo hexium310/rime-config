@@ -40,6 +40,10 @@ patch:
     - derive/^(.*)-$/$1;/
     - derive/^(.*)<$/$1,/
     - derive/^(.*)\\$/$1>/
+  model_status/dictionary: rime_mint
+  translator/dictionary: rime_mint
+  translator/always_show_comments: true
+  translator/spelling_hints: 8
   stroke/enable_completion: true
   stroke/prefix: uI
   radical_reverse_lookup/prefix: uU
